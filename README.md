@@ -49,3 +49,12 @@ Use: llblend [options] directories...   or  files
    llblend foo.png
 
 </pre>
+
+### Install on Windows (signed release)
+
+Download `llblend-<version>-x64.zip` from the [release](https://github.com/landenlabs/llblend/releases),
+unblock it, extract it, and run `powershell -ExecutionPolicy Bypass -File .\install-msix.ps1`.
+`llblend.exe` and its MSIX package are signed with a self-signed `CN=LanDen Labs` certificate, which
+the script trusts with one UAC prompt. The package puts the `llblend` command on your PATH.
+`uninstall-msix.ps1` removes it again. See [how-to-install.md](how-to-install.md);
+`scripts\build-dist.ps1` builds the signed zip locally.
