@@ -1,8 +1,8 @@
 ﻿<table border="0">
   <tr>
     <td>
-      <!-- VERSION -->v6.05.25<br>
-      <!-- DATE -->24-May-2026<br>
+      <!-- VERSION -->v6.12.10<br>
+      <!-- DATE -->13-Dec-2026<br>
       macOS<br>
       <a href="https://landenlabs.com">Home</a>
     </td>
@@ -34,7 +34,7 @@ Visit home website
 
 Help Banner:
 <pre>
-llblend  Dennis Lang <!-- VERSION -->v6.05.25<!-- DATE -->24-May-2026 (landenlabs.com)
+llblend  Dennis Lang <!-- VERSION -->v6.12.10<!-- DATE -->13-Dec-2026
 
 Des: 'Patented Image Blend
 Use: llblend [options] directories...   or  files
